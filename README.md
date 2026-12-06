@@ -14,6 +14,6 @@
 - 将某版本发布页面的地址中的 tag 替换成 expanded_assets
 
 ## 5.github源码地址:
-- https://github.com/user/repo/archive/refs/heads/branch.zip
+- https://github.com/user_name/repo_name/archive/refs/heads/branch_name.zip
 
 ## 
